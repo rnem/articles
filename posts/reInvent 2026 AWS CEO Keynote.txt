@@ -1,0 +1,36 @@
+𝗿𝗲:𝗜𝗻𝘃𝗲𝗻𝘁 𝟮𝟬𝟮𝟲 𝗶𝘀 𝗼𝗳𝗳 𝘁𝗼 𝗮 𝗴𝗿𝗲𝗮𝘁 𝘀𝘁𝗮𝗿𝘁 𝘄𝗶𝘁𝗵 𝗔𝗪𝗦 𝗖𝗘𝗢 Matt Garman'𝘀 𝗸𝗲𝘆𝗻𝗼𝘁𝗲
+
+Hope you're enjoying re:Invent so far! Yesterday's keynote brought a set of launches that move AI agents closer to doing real work in production.
+
+In my conversations with enterprise customers at Amazon Web Services (AWS), two concerns come up often. Teams want confidence that an agent will follow their rules, and they want it to understand how their business actually works. Yesterday's announcements address both.
+
+🟠𝗔𝗪𝗦 𝗚𝗿𝗲𝗲𝗻𝗹𝗶𝗴𝗵𝘁, now in preview, uses automated reasoning to turn rules written in natural language into deterministic controls. The rules are enforced in an engine outside the agent, and actions are checked before they go through. It builds on the same science behind IAM Access Analyzer and S3 Block Public Access, and it can reduce the need for a human to review each step.
+https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents
+
+🟠𝗔𝗪𝗦 𝗖𝗼𝗻𝘁𝗲𝘅𝘁, now generally available, builds a living map of how a company's data connects, including its terms, rules and relationships. It improves with use, so when one agent or expert fixes a mistake, other agents benefit too. In early testing, BBVA raised agent accuracy from 54% to 89%, and up to 97% after corrections.
+https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation
+
+🟠𝗔𝗺𝗮𝘇𝗼𝗻 𝗕𝗲𝗱𝗿𝗼𝗰𝗸 𝗚𝗮𝘁𝗲𝘄𝗮𝘆 𝗮𝗻𝗱 𝘀𝗺𝗮𝗿𝘁 𝗿𝗼𝘂𝘁𝗶𝗻𝗴, in gated preview, let organizations set dollar budgets per user, group or IAM role, enforced before a request reaches a model. In early results, smart routing delivered comparable quality at up to 50% lower cost, and Bundesliga cut costs on its AI fan companion by 35%.
+https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs
+
+🟠𝗢𝗻 𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆, 𝗔𝗪𝗦 𝗖𝗼𝗻𝘁𝗶𝗻𝘂𝘂𝗺 added new capabilities. It's designed to block malicious open source packages, agent skills and MCP servers before installation, respond to attacks in minutes, and find AI agents running across AWS, Azure and Google Cloud. AWS also introduced Amazon Ergo, an agentic reasoning model built for real-world work.
+https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents
+
+🟠𝗔𝗺𝗮𝘇𝗼𝗻 𝗘𝗿𝗴𝗼 is a new agentic reasoning model built for software engineering and enterprise agent work, released as fully open weights. Customers can run it on Amazon Bedrock or on their own hardware, and fine-tune it with their own data. On Bedrock it runs at over 400 output tokens per second on AWS Trainium3, at $1 per million input tokens and $3 per million output tokens. Amazon reports it ranks first among U.S. open-weights models on the seven coding benchmarks it shared. On Bedrock it also runs with zero data retention, so prompts and outputs aren't stored or used for training.
+https://www.aboutamazon.com/amazon-ergo
+
+For the customers I support, this helps them move from pilots to agents they can trust at scale. I'm looking forward to helping teams put these to work.
+
+What's holding your team back from putting AI agents into production today: trust in the guardrails, the agent's understanding of your business, or cost? 
+
+I'd love to hear in the comments.
+
+#AWSreInvent2026 #AWS #reInvent #AgenticAI #GenerativeAI #CloudComputing
+
+🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺
+
+✨ FOLLOW Roger Nem
+♻ LIKE and REPOST to help others
+🏷 TAG someone who needs to see this
+💬 COMMENT about it
+💾 Save this post for future reference
