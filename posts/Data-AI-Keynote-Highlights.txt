@@ -1,0 +1,27 @@
+𝗪𝗵𝗮𝘁 𝘀𝗵𝗼𝘂𝗹𝗱 𝗮 𝗱𝗮𝘁𝗮 𝗳𝗼𝘂𝗻𝗱𝗮𝘁𝗶𝗼𝗻 𝗹𝗼𝗼𝗸 𝗹𝗶𝗸𝗲 𝘄𝗵𝗲𝗻 𝗮𝗴𝗲𝗻𝘁𝘀 𝗮𝗿𝗲 𝘁𝗵𝗲 𝗼𝗻𝗲𝘀 𝘂𝘀𝗶𝗻𝗴 𝗶𝘁?
+ 
+Dr. Swami Sivasubramanian built his re:Invent Day 3 keynote around that question. Agents work at machine speed, and when the data can't keep up, it becomes the bottleneck.
+ 
+🟠𝗔𝗴𝗲𝗻𝘁-𝗿𝗲𝗮𝗱𝘆 𝗔𝘂𝗿𝗼𝗿𝗮 Aurora PostgreSQL now offers masked database branches for agents (Preview), data groups with per-tenant keys (Preview), and replication into Apache Iceberg within minutes through S3 Tables (Preview).
+ 
+🟠𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀 𝗮𝗻𝘆𝘄𝗵𝗲𝗿𝗲 Athena powered by DuckDB (Preview) can be up to 2x faster and up to 50% cheaper than Athena v3 on large datasets.
+ 
+🟠𝗖𝗼𝗻𝘁𝗲𝘅𝘁 𝗳𝗼𝗿 𝗮𝗴𝗲𝗻𝘁𝘀 AWS Context is now GA. In BBVA's testing it raised accuracy from 54% to 89%, and creating and storing context graphs is free.
+ 
+🟠𝗙𝗿𝗼𝗺 𝗣𝗢𝗖 𝘁𝗼 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 AWS Quick added Docs, Sheets, Slides and an industry catalog. AWS Ops Agent is now GA with code change risk analysis.
+ 
+𝗖𝘂𝘀𝘁𝗼𝗺𝗲𝗿 𝗹𝗲𝘀𝘀𝗼𝗻𝘀 Delta Air Lines designs how to stop an agent before it ever starts one. Cox Automotive put guardrails in place first, and its engineers are now moving 40% faster.
+
+Amazon Web Services (AWS) is building its data layer for agents. If you're learning AI, Aurora, Iceberg and SQL are worth learning alongside it.
+ 
+Which launch will you try first?
+
+#AWS #reInvent2026 #reInvent2026Day3 #AgenticAI #DataEngineering
+
+🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺
+
+✨ FOLLOW Roger Nem
+♻ LIKE and REPOST to help others
+🏷 TAG someone who needs to see this
+💬 COMMENT about it
+💾 Save this post for future reference
