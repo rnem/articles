@@ -1,0 +1,32 @@
+𝗜𝗻𝘀𝗶𝗱𝗲 𝘁𝗵𝗲 𝗲𝗻𝗴𝗶𝗻𝗲 𝗯𝘂𝗶𝗹𝘁 𝗳𝗼𝗿 𝘆𝗼𝘂𝗿 𝗮𝗺𝗯𝗶𝘁𝗶𝗼𝗻: 𝗺𝘆 𝘁𝗮𝗸𝗲𝗮𝘄𝗮𝘆𝘀 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗿𝗲:𝗜𝗻𝘃𝗲𝗻𝘁 𝟮𝟬𝟮𝟲 𝗰𝗹𝗼𝘀𝗶𝗻𝗴 𝗸𝗲𝘆𝗻𝗼𝘁𝗲
+
+"The punishment for having low ambition is that you will be successful in achieving that low ambition."
+ 
+Dr. Matt Wood closed Amazon Web Services (AWS) re:Invent 2026 with that line, and it stuck with me. His point was that ambition grows with each win. When building is cheap and easy to prototype, people aim higher. The cloud did that 15 to 20 years ago, and AI is doing it again.
+ 
+𝗪𝗵𝗮𝘁 𝘄𝗮𝘀 𝗮𝗻𝗻𝗼𝘂𝗻𝗰𝗲𝗱 
+• Trainium4 preview: 10x the compute of Trainium3, 5x the memory bandwidth and 2x the memory capacity, coming in the second half of 2027 
+• Adaptive volumes for Amazon EBS, so you pay only for the storage you use 
+• Security threat check in Amazon Bedrock Guardrails, which reviews an agent's next action and stops dangerous ones before they run 
+• Amazon Ergo, a model for software and agent work that completes tasks about 3.5x faster than leading proprietary models at one-tenth the cost
+ 
+𝗪𝗵𝗮𝘁 𝗜'𝗺 𝘁𝗮𝗸𝗶𝗻𝗴 𝗮𝘄𝗮𝘆 
+AI agents tuned a key Trainium4 circuit in under a week, work that used to take months. The circuit is 30% more energy efficient.
+ 
+Security matters more as agents take on real work. Software supply chain attacks nearly tripled year over year, so checking what an agent does, and not only what it says, is becoming a baseline control.
+ 
+We should judge models by whether the task gets done, not by the first answer. As Matt put it, think tasks, not tokens.
+ 
+His closing ask was simple: embrace the prototype and keep building.
+ 
+What are you building next?
+
+#AWSreInvent2026 #reInvent2026 #AWS #AI #AgenticAI #CloudSecurity #Trainium
+
+🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺
+
+✨ FOLLOW Roger Nem
+♻ LIKE and REPOST to help others
+🏷 TAG someone who needs to see this
+💬 COMMENT about it
+💾 Save this post for future reference
