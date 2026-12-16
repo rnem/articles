@@ -1,0 +1,22 @@
+🚀 𝗪𝗲 𝗷𝘂𝘀𝘁 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁 𝗔𝗴𝗲𝗻𝘁 𝗳𝗼𝗿 𝗔𝗪𝗦 (𝗦𝗔𝟯)
+
+SA3 is an open source MCP server that brings the Amazon Web Services (AWS) Security Reference Architecture (AWS SRA) into AI coding assistants like Kiro and Claude Code.
+ 
+Describe a security goal in plain language. SA3 reads your AWS Organization, compares it with AWS SRA, and builds a prioritized plan of epics and user stories. You never leave your IDE.
+ 
+In one session, you get an SRA-aligned design and implementation plan for your organization instead of spending months building it.
+ 
+SA3 explains each recommendation so you can weigh the trade-offs. It also saves your decisions as "Directive Controls," so each new session builds on the last one.
+ 
+It's built for new landing zones, organizations with hundreds of accounts, M&A, and partners onboarding customers.
+
+Link to the blog and GitHub in the comments below.
+
+#AWS #CloudSecurity #MCP #AgenticAI #SecurityArchitecture
+
+🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺🔻🔺
+✨ FOLLOW Roger Nem
+♻ LIKE and REPOST to help others
+🏷 TAG someone who needs to see this
+💬 COMMENT about it
+💾 Save this post for future reference
